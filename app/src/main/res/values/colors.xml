@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_green">#526B4B</color>
+    <color name="sage_green">#A5B58F</color>
+    <color name="light_sage">#DCE5D3</color>
+    <color name="cream">#E9E1CF</color>
+    <color name="background">#FAF9F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="dark_text">#303A2D</color>
+    <color name="gray_text">#858B80</color>
+    <color name="brown">#80664B</color>
+    <color name="red">#C65B50</color>
+</resources>
