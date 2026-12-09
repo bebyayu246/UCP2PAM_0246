@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TernakKU</string>
+    <string name="app_tagline">Kelola Peternakan Lebih Mudah</string>
+    <string name="welcome">Selamat Datang!</string>
+    <string name="login">Masuk</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="catalog">Katalog Hewan</string>
+    <string name="add_animal">Tambah Hewan</string>
+    <string name="save">Simpan</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="logout">Keluar</string>
+</resources>
